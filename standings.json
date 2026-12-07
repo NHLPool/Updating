@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:19:07.303696+00:00",
+  "updatedAt": "2026-12-07T15:02:06.729420+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -182,9 +182,9 @@
       "abbrev": "WPG",
       "name": "Winnipeg Jets",
       "points": 33,
-      "gamesPlayed": 31,
+      "gamesPlayed": 32,
       "wins": 14,
-      "losses": 12,
+      "losses": 13,
       "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
@@ -204,12 +204,34 @@
       "abbrev": "BUF",
       "name": "Buffalo Sabres",
       "points": 31,
-      "gamesPlayed": 29,
+      "gamesPlayed": 30,
       "wins": 13,
-      "losses": 11,
+      "losses": 12,
       "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
+    },
+    {
+      "abbrev": "SEA",
+      "name": "Seattle Kraken",
+      "points": 30,
+      "gamesPlayed": 28,
+      "wins": 14,
+      "losses": 12,
+      "otLosses": 2,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
+    },
+    {
+      "abbrev": "ANA",
+      "name": "Anaheim Ducks",
+      "points": 30,
+      "gamesPlayed": 31,
+      "wins": 14,
+      "losses": 15,
+      "otLosses": 2,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
     },
     {
       "abbrev": "SJS",
@@ -232,28 +254,6 @@
       "otLosses": 0,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-    },
-    {
-      "abbrev": "SEA",
-      "name": "Seattle Kraken",
-      "points": 28,
-      "gamesPlayed": 27,
-      "wins": 13,
-      "losses": 12,
-      "otLosses": 2,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
-    },
-    {
-      "abbrev": "ANA",
-      "name": "Anaheim Ducks",
-      "points": 28,
-      "gamesPlayed": 30,
-      "wins": 13,
-      "losses": 15,
-      "otLosses": 2,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
     },
     {
       "abbrev": "TOR",
