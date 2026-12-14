@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:58:13.884570+00:00",
+  "updatedAt": "2026-12-14T22:19:46.850458+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -49,11 +49,11 @@
     {
       "abbrev": "OTT",
       "name": "Ottawa Senators",
-      "points": 48,
-      "gamesPlayed": 35,
+      "points": 49,
+      "gamesPlayed": 36,
       "wins": 22,
       "losses": 9,
-      "otLosses": 4,
+      "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
     },
@@ -201,6 +201,17 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
     },
     {
+      "abbrev": "BUF",
+      "name": "Buffalo Sabres",
+      "points": 35,
+      "gamesPlayed": 33,
+      "wins": 15,
+      "losses": 13,
+      "otLosses": 5,
+      "seasonId": 20262027,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
+    },
+    {
       "abbrev": "ANA",
       "name": "Anaheim Ducks",
       "points": 35,
@@ -221,17 +232,6 @@
       "otLosses": 0,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-    },
-    {
-      "abbrev": "BUF",
-      "name": "Buffalo Sabres",
-      "points": 33,
-      "gamesPlayed": 32,
-      "wins": 14,
-      "losses": 13,
-      "otLosses": 5,
-      "seasonId": 20262027,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
     },
     {
       "abbrev": "SJS",
