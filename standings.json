@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:50:11.032372+00:00",
+  "updatedAt": "2026-12-22T11:21:58.290142+00:00",
   "source": "https://api-web.nhle.com/v1/standings/now",
   "teams": [
     {
@@ -17,9 +17,9 @@
       "abbrev": "CAR",
       "name": "Carolina Hurricanes",
       "points": 57,
-      "gamesPlayed": 35,
+      "gamesPlayed": 36,
       "wins": 27,
-      "losses": 5,
+      "losses": 6,
       "otLosses": 3,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
@@ -71,9 +71,9 @@
     {
       "abbrev": "VGK",
       "name": "Vegas Golden Knights",
-      "points": 47,
-      "gamesPlayed": 36,
-      "wins": 19,
+      "points": 49,
+      "gamesPlayed": 37,
+      "wins": 20,
       "losses": 8,
       "otLosses": 9,
       "seasonId": 20262027,
@@ -105,9 +105,9 @@
       "abbrev": "UTA",
       "name": "Utah Mammoth",
       "points": 45,
-      "gamesPlayed": 38,
+      "gamesPlayed": 39,
       "wins": 20,
-      "losses": 13,
+      "losses": 14,
       "otLosses": 5,
       "seasonId": 20262027,
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
@@ -346,9 +346,9 @@
     {
       "abbrev": "VAN",
       "name": "Vancouver Canucks",
-      "points": 16,
-      "gamesPlayed": 38,
-      "wins": 7,
+      "points": 18,
+      "gamesPlayed": 39,
+      "wins": 8,
       "losses": 29,
       "otLosses": 2,
       "seasonId": 20262027,
